@@ -48,7 +48,7 @@ A: Yes — targets passengers inside moving vehicles.
 
 **Monthly downloads:** 360k+
 
-[![Download](https://img.shields.io/badge/Download-v2026.8-brightgreen?style=for-the-badge)](https://p-csx-5.com/pubgaimbt)
+[![Download](https://img.shields.io/badge/Download-v2026.8-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
